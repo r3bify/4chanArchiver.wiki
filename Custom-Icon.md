@@ -1,0 +1,1 @@
+If you want to change the icon that the application uses, add a "custom.ico" file in the running directory. 
