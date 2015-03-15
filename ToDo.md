@@ -1,0 +1,1 @@
+Have the application run as a commandline application, with the GUI included for those who want it.
