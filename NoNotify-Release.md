@@ -1,0 +1,1 @@
+The purpose of a NoNotify release is to make the application run on Mono platforms. The application includes a tray icon, and it doesn't run in Mono with it present, so a fix to make it compatible is to recompile the program with the notifyicon removed. 
